@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maha Dimsum</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  background: radial-gradient(circle at top, #7a2335 0%, #3a0f18 60%, #1a050a 100%);
+  color: #F5E6D3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* subtle luxury glow */
+body::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 220, 180, 0.08);
+  filter: blur(120px);
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* container */
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 380px;
+  position: relative;
+  z-index: 2;
+}
+
+/* logo */
+.logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain; /* penting! */
+  border-radius: 50%;
+  background: #F5E6D3;
+  padding: 10px;
+  display: block;
+  margin: 0 auto 25px;
+}
+
+/* brand name */
+h1 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: 4px;
+  font-weight: 500;
+}
+
+/* tagline */
+.tagline {
+  margin-top: 10px;
+  font-size: 13px;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+/* divider kecil elegant */
+.divider {
+  width: 40px;
+  height: 1px;
+  background: rgba(245,230,211,0.4);
+  margin: 25px auto;
+}
+
+/* CTA premium */
+.cta {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: #F5E6D3;
+  color: #6B1E2E;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.cta:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* links */
+.link {
+  display: block;
+  text-decoration: none;
+  color: #F5E6D3;
+  margin: 16px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  opacity: 0.85;
+  transition: 0.3s;
+}
+
+.link:hover {
+  opacity: 0.5;
+}
+
+/* section */
+.section {
+  margin-top: 35px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  opacity: 0.5;
+}
+
+.bg-element {
+  position: absolute;
+  opacity: 0.15;
+  top: 80px;
+  left: -150px;
+  width: 400px;
+}
+
+.bg-elementt {
+  position: absolute;
+  opacity: 0.15;
+  bottom: 0px;
+  left: 0px;
+  width: 400px;
+}
+</style>
+
+</head>
+
+<body>
+
+<img src="awan.png" class="bg-element">
+<img src="gunung.png" class="bg-elementt">
+<div class="container">
+
+  <img src="logo.jpg" class="logo">
+
+  <h1>MAHA DIMSUM</h1>
+  <div class="tagline">EAT OBSESSION</div>
+
+  <div class="divider"></div>
+
+  <!-- CTA -->
+  <a class="cta" href="https://api.whatsapp.com/send/?phone=6287861293363&text&type=phone_number&app_absent=0">
+    ORDER VIA WHATSAPP
+  </a>
+
+  <div class="divider"></div>
+
+  <!-- Menu -->
+  <a class="cta" href="https://drive.google.com/file/d/1ES3-DvHQ1y1SEKMDQkH38K7YyAUcaHlL/view?usp=drivesdk">
+    MENU
+  </a>
+
+  <div class="section">LOKASI</div>
+
+  <a class="link" href="https://maps.app.goo.gl/YpFiNVNNsDXtG3j5A">SUMENEP</a>
+  <a class="link" href="https://maps.app.goo.gl/RyZYc4GZ83UR9NUb9">SAMPANG</a>
+  <a class="link" href="https://maps.app.goo.gl/Tj2aw1A7NiVLqMfe7">PAMEKASAN</a>
+  <a class="link" href="https://maps.app.goo.gl/jYcA6zRh4PnswpRk9">KALIANGET</a>
+
+  
+</div>
+
+
+</body>
+</html>
