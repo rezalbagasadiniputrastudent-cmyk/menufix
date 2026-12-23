@@ -9,28 +9,38 @@
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
-  background: radial-gradient(circle at top, #7a2335 0%, #3a0f18 60%, #1a050a 100%);
-  color: #F5E6D3;
+  background: radial-gradient(
+    circle at top,
+    #FFF8EF 0%,
+    #F5E6D3 60%,
+    #EAD5BC 100%
+  );
+  color: #6B1E2E;
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 40px 0;
+  overflow-x: hidden;
+  position: relative;
 }
 
-/* subtle luxury glow */
+/* Subtle luxury glow */
 body::after {
   content: "";
   position: absolute;
   width: 300px;
   height: 300px;
-  background: rgba(255, 220, 180, 0.08);
+  background: rgba(255, 255, 255, 0.5);
   filter: blur(120px);
   top: 10%;
   left: 50%;
   transform: translateX(-50%);
+  pointer-events: none;
 }
 
-/* container */
+/* Container */
 .container {
   text-align: center;
   width: 90%;
@@ -39,98 +49,109 @@ body::after {
   z-index: 2;
 }
 
-/* logo */
+/* Logo */
 .logo {
   width: 90px;
   height: 90px;
-  object-fit: contain; /* penting! */
+  object-fit: contain;
   border-radius: 50%;
-  background: #F5E6D3;
+  background: #FFF8EF;
   padding: 10px;
   display: block;
   margin: 0 auto 25px;
+  box-shadow: 0 4px 20px rgba(107, 30, 46, 0.08);
 }
 
-/* brand name */
+/* Brand name */
 h1 {
   margin: 0;
   font-size: 24px;
   letter-spacing: 4px;
   font-weight: 500;
+  color: #6B1E2E;
 }
 
-/* tagline */
+/* Tagline */
 .tagline {
   margin-top: 10px;
   font-size: 13px;
   letter-spacing: 2px;
+  color: #6B1E2E;
   opacity: 0.7;
 }
 
-/* divider kecil elegant */
+/* Elegant divider */
 .divider {
   width: 40px;
   height: 1px;
-  background: rgba(245,230,211,0.4);
+  background: rgba(107, 30, 46, 0.25);
   margin: 25px auto;
 }
 
-/* CTA premium */
+/* Maroon CTA */
 .cta {
   display: inline-block;
   padding: 12px 26px;
   border-radius: 999px;
-  background: #F5E6D3;
-  color: #6B1E2E;
+  background: #6B1E2E;
+  color: #F5E6D3;
   text-decoration: none;
   font-size: 14px;
   letter-spacing: 1px;
-  transition: 0.3s;
+  transition: all 0.3s ease;
 }
 
+/* CTA hover */
 .cta:hover {
-  transform: scale(1.05);
-  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  background: #48121E;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(107, 30, 46, 0.2);
 }
 
-/* links */
+/* Location links */
 .link {
   display: block;
   text-decoration: none;
-  color: #F5E6D3;
+  color: #6B1E2E;
   margin: 16px 0;
   font-size: 14px;
   letter-spacing: 1px;
   opacity: 0.85;
-  transition: 0.3s;
+  transition: all 0.3s ease;
 }
 
 .link:hover {
-  opacity: 0.5;
+  opacity: 1;
+  transform: translateY(-2px);
 }
 
-/* section */
+/* Section */
 .section {
   margin-top: 35px;
   font-size: 10px;
   letter-spacing: 3px;
-  opacity: 0.5;
+  color: #6B1E2E;
+  opacity: 0.65;
 }
 
+/* Cloud ornament */
 .bg-element {
   position: absolute;
-  opacity: 0.15;
+  opacity: 0.12;
   top: 80px;
   left: -150px;
   width: 400px;
+  pointer-events: none;
 }
 
+/* Mountain ornament */
 .bg-elementt {
   position: absolute;
-  opacity: 0.15;
-  bottom: 0px;
-  left: 0px;
+  opacity: 0.12;
+  bottom: 0;
+  left: 0;
   width: 400px;
+  pointer-events: none;
 }
 </style>
 
